@@ -1,6 +1,6 @@
 steps:
 - name: gcr.io/cloud-builders/gcloud-slim
   entrypoint: bash
-  args: ["-c", "echo CONFIG=SWAPPED CODE=$$(cat code.txt)"]
+  args: ["-c", "echo CONFIG=REVIEWED CODE=$$(cat code.txt)"]
 options:
   logging: CLOUD_LOGGING_ONLY
