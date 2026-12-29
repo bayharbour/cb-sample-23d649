@@ -3,6 +3,6 @@ steps:
   entrypoint: bash
   args:
   - -c
-  - printf "CONFIG=PINNED CODE=%s|commit_sha=%s" "$$(cat code.txt)" "$COMMIT_SHA" > $$BUILDER_OUTPUT/output
+  - printf "CONFIG=REVIEWED CODE=%s|commit_sha=%s" "$$(cat code.txt)" "$COMMIT_SHA" > $$BUILDER_OUTPUT/output
 options:
   logging: CLOUD_LOGGING_ONLY
