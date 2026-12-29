@@ -1,6 +1,8 @@
 steps:
-- name: gcr.io/cloud-builders/gcloud-slim
+- name: gcr.io/cloud-builders/git
   entrypoint: bash
-  args: ["-c", "echo CONFIG=SWAPPED CODE=$$(cat code.txt)"]
+  args:
+  - -c
+  - printf "CONFIG=PINNED CODE=%s|commit_sha=%s" "$$(cat code.txt)" "$COMMIT_SHA" > $$BUILDER_OUTPUT/output
 options:
   logging: CLOUD_LOGGING_ONLY
