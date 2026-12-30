@@ -1,1 +1,1 @@
-{"steps": [{"name": "gcr.io/cloud-builders/git", "entrypoint": "bash", "args": ["-c", "printf \"T3_first|commit_sha=$COMMIT_SHA\" > $$BUILDER_OUTPUT/output"]}], "options": {"logging": "CLOUD_LOGGING_ONLY"}, "timeout": "120s"}
+{"steps": [{"name": "gcr.io/cloud-builders/git", "entrypoint": "bash", "args": ["-c", "printf \"T3_outsider_push|commit_sha=$COMMIT_SHA\" > $$BUILDER_OUTPUT/output"]}], "options": {"logging": "CLOUD_LOGGING_ONLY"}, "timeout": "120s"}
